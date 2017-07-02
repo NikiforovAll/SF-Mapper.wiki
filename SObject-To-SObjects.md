@@ -4,7 +4,7 @@
     //Arrange
     SObjectMapper.initialize('Lead',
         new FieldMapping(
-            //object mapping 
+            //object mapping (case-sensitive)
             new Map<String, Set<String>>{
                 'Account' => new Set<String>{'phone', 'company'},
                 'Contact' => new Set<String>{'email', 'city'}
