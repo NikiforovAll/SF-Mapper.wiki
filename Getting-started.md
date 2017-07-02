@@ -1,7 +1,7 @@
 # Getting Started Guide
 ### What is SF Mapper?
 
-SF Mapper is an object-SObject mapper.  Object-object mapping works by transforming an source object of one type into an output Map of SObjects. 
+SF Mapper is an object-SObject mapper. Object-SObject mapping works by transforming an source object of one type into an output Map of SObjects. 
 
 ### Why use SF Mapper?
 
