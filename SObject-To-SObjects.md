@@ -9,7 +9,7 @@
                 'Account' => new Set<String>{'phone', 'company'},
                 'Contact' => new Set<String>{'email', 'city'}
             },
-            //field mapping
+            //field mapping (case-sensitive)
             new Map<String, String>{
                 'company' => 'Name',
                 'city' => 'MailingCity'
