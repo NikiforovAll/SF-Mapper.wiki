@@ -1,6 +1,6 @@
 ## Example
 ```java
-@isTest static void test_multi_split_newly_created_records_success() {
+@isTest static void test_multi_split_success() {
     //Arrange
     SObjectMapper.initialize('Lead',
         new FieldMapping(
