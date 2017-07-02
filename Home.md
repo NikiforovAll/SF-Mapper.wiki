@@ -6,5 +6,5 @@ New to SF Mapper? Check out the [[Getting Started]] page first.
 
 # General Features
 * [[SObject to SObjects]]
-* [[JSON to sObjects]]
+* [[JSON to SObjects]]
 
