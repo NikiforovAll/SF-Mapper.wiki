@@ -6,3 +6,6 @@ SF Mapper is an object-SObject mapper.  Object-object mapping works by transform
 ### Why use SF Mapper?
 
 Mapping code is boring. Testing mapping code is even more boring. SF Mapper provides simple configuration of mapping source object (which is generally abstraction of any data source, it could be another SObject or JSON) to map of SObjects. 
+
+## How do I use SF Mapper?
+First, you need both a source and destination type to work with. 
