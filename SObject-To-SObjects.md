@@ -12,7 +12,7 @@
             //field mapping (case-sensitive)
             new Map<String, String>{
                 'company' => 'Name',
-                'city' => 'MailingCity'
+                'city' => 'mailingCity'
             }
         )
     );
