@@ -23,7 +23,7 @@
         Company = 'Test Company'
     );
     //Act
-    Map<String, sObject> result = SObjectMapper.mapObject(new SObjectResourceProvider(lead));
+    Map<String, sObject> result = SObjectMapper.mapObject(lead);
     Account account = (Account)result.get('Account');
     Contact contact = (Contact)result.get('Contact');
     //Assert
