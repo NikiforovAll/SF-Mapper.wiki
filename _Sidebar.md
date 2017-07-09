@@ -1,6 +1,6 @@
 # Overview
 * [[Home]]
-* [[Getting-started]]
+* [[Getting started]]
 # Features
 * [[SObject to SObjects]]
 * [[JSON to SObjects]]
