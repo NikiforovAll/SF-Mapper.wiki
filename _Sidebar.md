@@ -1,7 +1,7 @@
-##Info 
+# Info 
 * [[Home]]
 * [[Getting-started]]
-## Features
+# Features
 * [[SObject to SObjects]]
 * [[JSON to SObjects]]
 * [[Default mapping object]]
