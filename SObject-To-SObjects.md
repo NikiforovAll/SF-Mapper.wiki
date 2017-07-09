@@ -1,20 +1,13 @@
 ## Example
 ```java
-@isTest static void test_multi_split_success() {
+@isTest static void test_multi_split_from_config_builder_success() {
     //Arrange
-    SObjectMapper.initialize('Lead',
-        new FieldMapping(
-            //object mapping (case-sensitive)
-            new Map<String, Set<String>>{
-                'Account' => new Set<String>{'phone', 'company'},
-                'Contact' => new Set<String>{'email', 'city'}
-            },
-            //field mapping (case-sensitive)
-            new Map<String, String>{
-                'company' => 'Name',
-                'city' => 'mailingCity'
-            }
-        )
+    SObjectMapper.initialize(
+        new MapperConfigBuilder('Lead')
+            .addObjectMapping('Account', '*')
+            .addObjectMapping('Contact', new List<String>{'Email', 'City'})
+            .addFieldMapping('Company', 'Name')
+            .addFieldMapping('City', 'MailingCity')
     );
     Lead lead = new Lead(
         Email = 'testlead@test.com',
@@ -31,5 +24,6 @@
     system.assertEquals(lead.Phone, account.Phone);
     system.assertEquals(lead.City, contact.MailingCity);
     system.assertEquals(lead.Email, contact.Email);
+    
 }
 ```
