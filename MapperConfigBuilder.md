@@ -1,15 +1,15 @@
 Provide object mapping via: 
 ```java
-public MapperConfigBuilder addObjectMapping(String objectName, List<String> listToAdd);
-public MapperConfigBuilder addObjectMapping(String objectName, String wildcard);
+addObjectMapping(String objectName, List<String> listToAdd);
+addObjectMapping(String objectName, String wildcard);
 
 ```
 Provide field mapping via: 
 ```java
-public MapperConfigBuilder addFieldMapping(String source, FieldMappingRule rule);
-public MapperConfigBuilder addFieldMapping(String objectName, String destination);
-public MapperConfigBuilder addFieldMapping(Map<String, FieldMappingRule> fieldMappingMap);
-public MapperConfigBuilder addFieldMapping(Map<String, String> fieldMappingMap);
+addFieldMapping(String source, FieldMappingRule rule);
+addFieldMapping(String objectName, String destination);
+addFieldMapping(Map<String, FieldMappingRule> fieldMappingMap);
+addFieldMapping(Map<String, String> fieldMappingMap);
 
 ```
 Usage: 
