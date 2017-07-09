@@ -29,7 +29,12 @@ So you can use it:
 SObjectMapper.initialize(
     new MapperConfigBuilder('scheme1')
         .addObjectMapping('Test__c', '*')
-        .addFieldMapping('test', new FieldMappingRule('Text__c', new MyCustomFormatter()))
+        .addFieldMapping('test', 
+            new FieldMappingRule(
+                'Text__c',
+                new MyCustomFormatter()
+            )
+        )
 );
 
 Map<String, Object> test = new Map<String, Object>{
