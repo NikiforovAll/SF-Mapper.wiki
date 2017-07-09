@@ -1,7 +1,7 @@
 ## Example
 You can provide default mapping object via *addObjectMapping('objectName', '*')* methid or implement *getDefaultMappingObject* method in your own implementation. 
 ```java
-@isTest static void test_multi_split_from_config_builder_json_success() {
+@isTest static void test() {
     //Arrange
     SObjectMapper.initialize(
         new MapperConfigBuilder('scheme-name')
