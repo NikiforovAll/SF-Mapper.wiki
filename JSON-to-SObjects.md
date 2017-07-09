@@ -7,12 +7,12 @@
             .addObjectMapping('Account', '*')
             .addObjectMapping('Contact', new List<String>{'Email', 'City'})
             .addFieldMapping('City', 'MailingCity')
-            .addFieldMapping('numberOfEmployees', 'NumberOfEmployees')
+            .addFieldMapping('numbOfEmployees', 'NumberOfEmployees')
     );
     Map<String, String> leadJson = new Map<String, String>{
         'Email' => 'testlead@test.com',
         'City' => 'test address',
-        'numberOfEmployees' => '3'
+        'numbOfEmployees' => '3'
     };
     //Act
     Map<String, sObject> result = SObjectMapper.mapObject(new JsonResourceProvider(JSON.serialize(leadJson), 'LeadFromJson'));
@@ -22,6 +22,6 @@
     //Assert
     system.assertEquals(leadJson.get('City'), contact.MailingCity);
     system.assertEquals(leadJson.get('Email'), contact.Email);
-    system.assertEquals(Integer.valueOf(leadJson.get('numberOfEmployees')), account.NumberOfEmployees);
+    system.assertEquals(Integer.valueOf(leadJson.get('numbOfEmployees')), account.NumberOfEmployees);
 }
 ```
