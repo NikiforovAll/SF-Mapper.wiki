@@ -1,4 +1,4 @@
-# Info 
+# Overview
 * [[Home]]
 * [[Getting-started]]
 # Features
