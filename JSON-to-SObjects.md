@@ -15,7 +15,9 @@
         'numbOfEmployees' => '3'
     };
     //Act
-    Map<String, sObject> result = SObjectMapper.mapObject(new JsonResourceProvider(JSON.serialize(leadJson), 'LeadFromJson'));
+    Map<String, sObject> result = SObjectMapper.mapObject(
+        new JsonResourceProvider(JSON.serialize(leadJson), 'LeadFromJson')
+    );
     Contact contact = (Contact)result.get('Contact');
     Account account = (Account)result.get('Account');
     
