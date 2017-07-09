@@ -8,4 +8,4 @@ New to SF Mapper? Check out the [[Getting Started]] page first.
 * [[SObject to SObjects]]
 * [[JSON to SObjects]]
 * [[Field Formatter]]
-
+* [[Default mapping object]]
