@@ -7,5 +7,5 @@ New to SF Mapper? Check out the [[Getting Started]] page first.
 # General Features
 * [[SObject to SObjects]]
 * [[JSON to SObjects]]
-* [[Field Formatter]]
 * [[Default mapping object]]
+* [[Field Formatter]]
