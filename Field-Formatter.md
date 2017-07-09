@@ -36,6 +36,8 @@ Map<String, Object> test = new Map<String, Object>{
     'test' => 'test',
 };
 String data = Json.serialize(test);
-Map<String, sObject> result = SObjectMapper.mapObject(new JsonResourceProvider(data), 'scheme1');
+Map<String, sObject> result = SObjectMapper.mapObject(
+    new JsonResourceProvider(data), 'scheme1'
+);
 // Result: {Test__c=Test__c:{Text__c=TEST}}
 ```
