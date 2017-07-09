@@ -14,8 +14,8 @@
     //Act
     Map<String, sObject> result = SObjectMapper.mapObject(
         new JsonResourceProvider(JSON.serialize(leadJson), 'scheme-name'));
+
     Account account = (Account)result.get('Account');
-    
     //Assert
     system.assertEquals(leadJson.get('Phone'), account.Phone);
     system.assertEquals(Integer.valueOf(leadJson.get('NumberOfEmployees')), account.NumberOfEmployees);
