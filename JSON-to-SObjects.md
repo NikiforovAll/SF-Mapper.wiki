@@ -1,4 +1,5 @@
 ## Example
+Only plain JSON is supported.
 ```java
 @isTest static void test() {
     //Arrange
