@@ -4,7 +4,7 @@
     //Arrange
     SObjectMapper.initialize(
         new MapperConfigBuilder('Lead')
-            .addObjectMapping('Account', '*')
+            .addObjectMapping('Account', new List<String>{'Phone', 'Company'})
             .addObjectMapping('Contact', new List<String>{'Email', 'City'})
             .addFieldMapping('Company', 'Name')
             .addFieldMapping('City', 'MailingCity')
