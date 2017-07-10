@@ -45,6 +45,6 @@ Map<String, sObject> sObjectsToUpdateMap = new Map<String, sObject> {
     'Contact' => contact
 };
 
-SObjectMapper.mapObject(new SObjectResourceProvider(lead), sObjectsToUpdateMap);
+SObjectMapper.mapObject(lead, sObjectsToUpdateMap);
 ```
 See examples for SObject-toSObjects mapping: [example](https://github.com/NikiforovAll/SF-Mapper/blob/master/src/classes/SObjectMapperTest.cls)
