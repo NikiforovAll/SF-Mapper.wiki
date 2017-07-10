@@ -1,5 +1,5 @@
 ## Example
-You can provide default mapping object via *addObjectMapping('objectName', '*')* methid or implement *getDefaultMappingObject* method in your own implementation. 
+You can provide default mapping object via *addObjectMapping('objectName', '*')* method or implement *getDefaultMappingObject* method in your own implementation. 
 ```java
 @isTest static void test() {
     //Arrange
