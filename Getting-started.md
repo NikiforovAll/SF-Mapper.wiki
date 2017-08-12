@@ -16,10 +16,9 @@ new SObjectResourceProvider(new Account(Name = 'Acc'));
 To specify mapping rules you need to provide instance of class that implements IFieldMapping. 
 ```java
 public interface IFieldMapping {
-   //determines the object to which the field is copied 
-   Map<String, Set<String>> getObjectMapping();
-   //specify this is field name is changed 
-   Map<String, String> getFieldMapping();
+	String getDefaultMappingObject();
+	List<FieldMappingRule> getMappingRules();
+	Set<String> getObjectNames();
 }
 ``` 
 The advantage of IFieldMapping interface is that you can provide own implementation. For example dynamically fetch field mapping from custom settings etc. 
